@@ -25,16 +25,6 @@ Cuando no estoy escribiendo líneas de código o resolviendo problemas técnicos
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![CodeIgniter](https://img.shields.io/badge/CodeIgniter-E34F26?style=for-the-badge&logo=codeigniter&logoColor=white)
 
-## Proyectos destacados
-
-- [Sistema ERP](https://github.com/ferrcode1/ERP-System) – ERP para la gestión de empleados y clientes.
-- [Tienda en línea](https://github.com/ferrcode1/online-store) – Tienda de dropshipping.
-
-## Estadísticas de GitHub
-
-
-
-
 ## Actualmente trabajando en:
 
 - Implementación de nuevas funciones en un ERP para un cliente de México.
